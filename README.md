@@ -10,6 +10,6 @@ the YouTube Data API v3 (`videos.insert`), and verifies its own uploads
 - It accesses **only the owner's own YouTube channels**, authorized via OAuth.
 
 This repository exists to provide public documentation and the privacy policy
-for the YouTube API Services compliance audit. See [PRIVACY.md](PRIVACY.md).
+for the YouTube API Services compliance audit. See [PRIVACY.md](PRIVACY.md) and [TERMS.md](TERMS.md).
 
 Contact: chauhanoverflow@gmail.com

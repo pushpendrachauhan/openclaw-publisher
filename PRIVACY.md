@@ -35,6 +35,16 @@ tool uses YouTube API Services.
 - You can revoke the tool's access at any time via
   [Google security settings](https://myaccount.google.com/permissions).
 
+## Data deletion
+
+- The tool's locally stored publishing records (video IDs and titles of its
+  own uploads) can be deleted at any time by deleting the tool's local files.
+- OAuth access can be revoked at any time via
+  [Google security settings](https://myaccount.google.com/permissions), which
+  immediately invalidates the stored tokens.
+- No data is stored anywhere other than the developer's personal computer,
+  so local deletion removes it completely.
+
 ## YouTube API Services
 
 By using YouTube API Services, the tool is bound by the
